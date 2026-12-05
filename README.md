@@ -2,7 +2,7 @@
 
 할로윈 레크레이션 사탕 점수판. 진행자가 점수를 입력하면 다른 기기에서 실시간으로 볼 수 있어요.
 
-- 보기 링크: https://minuk1749.github.io/SALC-Halloween-Party/
+- 보기 링크: https://mixxuk.github.io/SALC-Halloween-Party/
 - 진행자 링크: 보기 링크 뒤에 `?host=진행자키` (진행자에게만 따로 전달)
 
 ## 설정
